@@ -44,6 +44,7 @@ Resize the frame and rotate it using OpenCV functions, then display the processe
 
 ### Developed By:
 ***Name: KARTHIKEYAN A***
+
 ***Register No: 212225230131***
 ```python,c
 # Import required libraries
