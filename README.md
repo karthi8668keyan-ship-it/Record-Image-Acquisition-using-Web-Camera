@@ -43,8 +43,8 @@ Resize the frame and rotate it using OpenCV functions, then display the processe
 ## 💻 Program
 
 ### Developed By:
-***Name: Sairam V***
-***Register No: 212225230237***
+***Name: KARTHIKEYAN A***
+***Register No: 212225230131***
 ```python,c
 # Import required libraries
 import cv2
